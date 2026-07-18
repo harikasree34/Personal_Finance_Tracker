@@ -1,0 +1,70 @@
+<app-navbar></app-navbar>
+
+<div class="container">
+
+  <app-sidebar></app-sidebar>
+
+  <div class="content">
+
+    <h2>Financial Reports</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <h3>Total Income</h3>
+    <h2>₹{{totalIncome}}</h2>
+  </div>
+
+  <div class="card">
+    <h3>Total Expense</h3>
+    <h2>₹{{totalExpense}}</h2>
+  </div>
+
+  <div class="card">
+    <h3>Balance</h3>
+    <h2>₹{{balance}}</h2>
+  </div>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Date</th>
+<th>Category</th>
+<th>Type</th>
+<th>Amount</th>
+<th>Description</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr *ngFor="let t of transactions">
+
+<td>{{t.date}}</td>
+<td>{{t.category}}</td>
+<td>{{t.type}}</td>
+<td>₹{{t.amount}}</td>
+<td>{{t.description}}</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<br>
+
+<button (click)="downloadPDF()">
+Download PDF
+</button>
+
+<button (click)="downloadCSV()">
+Download CSV
+</button>
+
+</div>

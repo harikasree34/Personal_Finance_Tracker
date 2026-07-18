@@ -1,0 +1,77 @@
+<app-navbar></app-navbar>
+
+<div class="container">
+
+  <app-sidebar></app-sidebar>
+
+  <div class="content">
+
+    <h2>Budget</h2>
+
+    <div class="form">
+
+      <input
+        type="text"
+        placeholder="Month"
+        [(ngModel)]="budget.month">
+
+      <input
+        type="number"
+        placeholder="Budget Amount"
+        [(ngModel)]="budget.amount">
+
+      <button *ngIf="!isEdit"
+              (click)="saveBudget()">
+        Save Budget
+      </button>
+
+      <button *ngIf="isEdit"
+              (click)="updateBudget()">
+        Update Budget
+      </button>
+
+    </div>
+
+    <br>
+
+    <table>
+
+      <thead>
+
+      <tr>
+        <th>Month</th>
+        <th>Amount</th>
+        <th>Action</th>
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr *ngFor="let b of budgets">
+
+        <td>{{b.month}}</td>
+
+        <td>₹{{b.amount}}</td>
+
+        <td>
+
+          <button (click)="editBudget(b)">
+            Edit
+          </button>
+
+          <button (click)="deleteBudget(b.id)">
+            Delete
+          </button>
+
+        </td>
+
+      </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

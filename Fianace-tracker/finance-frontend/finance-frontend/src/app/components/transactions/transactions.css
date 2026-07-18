@@ -1,0 +1,42 @@
+.container{
+    display:flex;
+}
+
+.content{
+    margin-left:270px;
+    margin-top:80px;
+    width:100%;
+    padding:20px;
+}
+
+.add-btn{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    margin-bottom:20px;
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#1976d2;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+button{
+    margin:5px;
+    padding:5px 10px;
+}

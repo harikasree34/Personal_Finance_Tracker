@@ -1,0 +1,43 @@
+.container{
+    display:flex;
+}
+
+.content{
+    margin-left:270px;
+    margin-top:80px;
+    padding:20px;
+    width:100%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.card{
+    padding:20px;
+    border-radius:10px;
+    color:white;
+    text-align:center;
+}
+
+.income{
+    background:#28a745;
+}
+
+.expense{
+    background:#dc3545;
+}
+
+.balance{
+    background:#0d6efd;
+}
+
+.transaction{
+    background:#6f42c1;
+}
+
+.card h2{
+    font-size:30px;
+}
